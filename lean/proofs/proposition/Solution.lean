@@ -1,6 +1,5 @@
 import Target
-import Positive9C0D
-import WindowUnion
+import TwinCertificate
 
 theorem wishpool_solution : wishpool_target_prop := by
   intro r hr
