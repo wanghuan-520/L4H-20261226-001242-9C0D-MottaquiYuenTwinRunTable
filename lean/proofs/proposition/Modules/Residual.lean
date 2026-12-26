@@ -1,9 +1,6 @@
 import ResidualGroup0
-import ResidualGroup1
 import ResidualGroup2
-import ResidualGroup3
 import ResidualGroup4
-import ResidualGroup5
 
 namespace Survivor9C0D
 
